@@ -1,0 +1,26 @@
+================================================
+The Pothos graphical designer tool
+================================================
+
+.. image:: http://www.joshknows.com/images/cache/a88960627c977ee93b544b8e8f24c438.png
+
+================================================
+`Documentation`_
+================================================
+
+See the `documentation page`_ for a step-by-step guide to using the Pothos GUI with helpful screencaps.
+
+.. _`documentation page`: https://github.com/pothosware/pothos-gui/wiki/Documentation
+.. _`Documentation`: https://github.com/pothosware/pothos-gui/wiki/Documentation
+
+================================================
+Screencaps
+================================================
+
+.. image:: https://github.com/pothosware/pothos-gui/wiki/images/properties_dialog_screencap.png
+
+.. image:: https://github.com/pothosware/pothos-gui/wiki/images/affinity_zones_screencap.png
+
+.. image:: https://github.com/pothosware/pothos-gui/wiki/images/signal_slots_screencap.png
+
+.. image:: https://github.com/pothosware/pothos-gui/wiki/images/zoom_demo.png
