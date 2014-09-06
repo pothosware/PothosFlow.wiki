@@ -169,12 +169,17 @@ Enter a unique name for the new page:
 The new page will appear a new tab on the left side of the graph editor.
 Click on the tab to switch between graph editor pages:
 
-.. image:: https://raw.githubusercontent.com/wiki/pothosware/pothos-gui/images/tutorial_pages_crated.png
+.. image:: https://raw.githubusercontent.com/wiki/pothosware/pothos-gui/images/tutorial_pages_created.png
 
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 Moving to another page
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
+To move graph objects to another page, first select one or more graph objects.
+Then select the Edit menu or right click on the editor to open a context menu.
+Choose the "Move graph objects..." submenu and select one of the available pages:
+
+.. image:: https://raw.githubusercontent.com/wiki/pothosware/pothos-gui/images/tutorial_pages_move.png
 
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 Inserting graph breakers
