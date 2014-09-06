@@ -4,9 +4,11 @@ Launching the GUI
 PothosGui should be in your executable search path.
 Open up a terminal and type PothosGui and hit enter:
 
-::
+.. image:: https://raw.githubusercontent.com/wiki/pothosware/pothos-gui/images/tutorial_open_terminal.png
 
-    PothosGui
+The following window should appear:
+
+.. image:: https://raw.githubusercontent.com/wiki/pothosware/pothos-gui/images/tutorial_opened_gui.png
  
 ===============================================
 Inserting a block
