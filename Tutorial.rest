@@ -87,26 +87,26 @@ A connection will be created from the signal to the slot.
 
 .. image:: https://raw.githubusercontent.com/wiki/pothosware/pothos-gui/images/tutorial_connection_sigslots_after.png
 
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Configuring signals and slots
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
 Next, the connection must be configured by selecting
 from a list of available signals and available slots.
 The new signals and slots connection will have the text "Empty" on it.
-Double click on the connection to open a configuration panel for the connection.
+Double click on the connection to open its configuration panel.
 
 .. image:: https://raw.githubusercontent.com/wiki/pothosware/pothos-gui/images/tutorial_connection_sigslots_edit.png
 
-Click on an available slot, and click on an available signal.
-A new connection between that signal and slot will appear in the list.
+The configuration panel allows users to connect individual signals and slots by name.
+Click on an available slot to select it, and then click on an available signal.
+A new connection between the selected signal and slot will appear in the list.
 
 .. image:: https://raw.githubusercontent.com/wiki/pothosware/pothos-gui/images/tutorial_connection_sigslots_edit_connect.png
 
 Click the "Commit" button to apply the changes.
 
 .. image:: https://raw.githubusercontent.com/wiki/pothosware/pothos-gui/images/tutorial_connection_sigslots_edit_commit.png
-
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-Deleting a connection
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-
 
 ===============================================
 Using widget blocks
