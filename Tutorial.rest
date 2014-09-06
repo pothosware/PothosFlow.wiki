@@ -267,6 +267,7 @@ The affinity zones panel is a dockable widget that allows the user to configure 
 This domain includes which host, CPU affinity, number of threads, and more.
 The affinity zones panel is a dock widget, and can be moved and re-positioned within the main window.
 If the affinity zones panel is not visible, make sure that "Affinity Zones" is checked under the view menu.
+By default, an entry for a "default" zone will always be available.
 
 .. image:: https://raw.githubusercontent.com/wiki/pothosware/pothos-gui/images/tutorial_affinity_zones.png
 
@@ -275,7 +276,7 @@ Creating an affinity zone
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 To create a new affinity zone, open the the affinity zones panel.
-At the bottom of the panel, enter a unique name into the line editor and click "Create Zone".
+At the bottom of the panel, enter a unique name into the text entry and click "Create Zone".
 
 .. image:: https://raw.githubusercontent.com/wiki/pothosware/pothos-gui/images/tutorial_affinity_zones_create.png
 
@@ -299,3 +300,20 @@ The modified blocks will take on the color chosen for the selected affinity zone
 
 .. image:: https://raw.githubusercontent.com/wiki/pothosware/pothos-gui/images/tutorial_affinity_zones_applied.png
 
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Additional affinity notes
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+When a block is created, its affinity zone is "clear" or not set.
+This is not the same as the "default" affinity zone available in the menu, which can be customized.
+When the affinity zone is not set, the block will execute on a dedicated localhost process with default thread pool settings.
+
+Graphical widgets will always be assigned to the "GUI" affinity zone
+to guarantee that the widgets will be instantiated in the same process as the main GUI.
+The GUI affinity zone does not have an entry in the zone editor,
+but is always available in the "Graph blocks affinity..." submenu.
+
+The user may choose to move blocks into the GUI affinity zone.
+The reason that blocks do not run in the GUI zone by default
+is that "bad" blocks that abort or segfault can crash the process,
+and this would cause the GUI to crash in-turn.
