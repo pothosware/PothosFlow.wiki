@@ -53,6 +53,18 @@ or by clicking the "Add Block" button.
 
 .. image:: https://raw.githubusercontent.com/wiki/pothosware/pothos-gui/images/tutorial_block_tree_dnd.png
 
+^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Modify parameters
+^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+To modify the parameters of a block, double click on the block
+or select the block and choose Edit -> Properties from the menu.
+The properties panel dialog will appear.
+Use this panel to change various parameters,
+and click "Commit" button when done editing.
+
+.. image:: https://raw.githubusercontent.com/wiki/pothosware/pothos-gui/images/tutorial_block_props.png
+
 ----
 
 ===============================================
