@@ -112,6 +112,29 @@ Click the "Commit" button to apply the changes.
 Using widget blocks
 ===============================================
 
+Some blocks have an associated widget which can be inserted into the graph editor.
+
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Insert graphical widget
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Right click on the graph editor, or use the edit menu.
+The menu will have submenu called "Insert graph widgets...".
+This submenu contains a list of available graphical widgets which can be inserted into the editor.
+Select one of the available widgets from the list, and a new widget will appear in the editor.
+
+.. image:: https://raw.githubusercontent.com/wiki/pothosware/pothos-gui/images/tutorial_widget_blocks_menu.png
+
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Configure graphical widget
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Graphical widgets can be moved around the editor and resized.
+Simply mouse over the widget and a size-grip will appear.
+The size grip can be used to move and resize the widget.
+
+.. image:: https://raw.githubusercontent.com/wiki/pothosware/pothos-gui/images/tutorial_widget_blocks_move.png
+
 ===============================================
 Graph pages and breakers
 ===============================================
