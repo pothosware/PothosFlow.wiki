@@ -47,7 +47,7 @@ Drag and drop blocks
 
 Use the mouse to drag and drop blocks from the block tree into the graph editor.
 In addition, a block can be added to the editor by double clicking the selection
-or by clicking the "Add" button.
+or by clicking the "Add Block" button.
 
 .. image:: https://raw.githubusercontent.com/wiki/pothosware/pothos-gui/images/tutorial_block_tree_dnd.png
 
@@ -55,8 +55,44 @@ or by clicking the "Add" button.
 Creating connections
 ===============================================
 
-* connecting streaming ports
-* Connecting signals and slots
+Connections describe a flow of data from a data provider (an output) to a data consumer (an input).
+A block has two types of data providers: output ports and a signal emitter.
+A block has two types of data consumers: input ports and a slot acceptor.
+
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Connecting streaming ports
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+To create a stream connection,
+click on a output streaming port,
+then click on an input streaming port.
+The clicks must occur in that order.
+A connection will be created from the output port to the input port.
+
+.. image:: https://raw.githubusercontent.com/wiki/pothosware/pothos-gui/images/tutorial_connection_stream_after.png
+
+.. image:: https://raw.githubusercontent.com/wiki/pothosware/pothos-gui/images/tutorial_connection_stream_before.png
+
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Connecting signals and slots
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+To create a signals and slots connection,
+click on a block's signal emitter,
+then click on the main body of block.
+The clicks must occur in that order.
+A connection will be created from the signal to the slot.
+
+Next, the connection must be configured by selecting
+from a list of available signals and available slots.
+The new signals and slots connection will have the text "Empty" on it.
+Double click on the connection to open a configuration panel for the connection.
+
+
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Deleting a connection
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
 
 ===============================================
 Using widget blocks
