@@ -11,7 +11,9 @@ Open up a terminal and type PothosGui and hit enter:
 The following window should appear:
 
 .. image:: https://raw.githubusercontent.com/wiki/pothosware/pothos-gui/images/tutorial_opened_gui.png
- 
+
+----
+
 ===============================================
 Inserting a block
 ===============================================
@@ -50,6 +52,8 @@ In addition, a block can be added to the editor by double clicking the selection
 or by clicking the "Add Block" button.
 
 .. image:: https://raw.githubusercontent.com/wiki/pothosware/pothos-gui/images/tutorial_block_tree_dnd.png
+
+----
 
 ===============================================
 Creating connections
@@ -108,6 +112,8 @@ Click the "Commit" button to apply the changes.
 
 .. image:: https://raw.githubusercontent.com/wiki/pothosware/pothos-gui/images/tutorial_connection_sigslots_edit_commit.png
 
+----
+
 ===============================================
 Using widget blocks
 ===============================================
@@ -135,17 +141,58 @@ The size grip can be used to move and resize the widget.
 
 .. image:: https://raw.githubusercontent.com/wiki/pothosware/pothos-gui/images/tutorial_widget_blocks_move.png
 
+----
+
 ===============================================
 Graph pages and breakers
 ===============================================
+
+Topology designs can be split across multiple pages to better organize the design
+or when a design cannot fit within a single page.
+In addition, graphical widgets can be moved to a display-only page
+to create a top-level visualization and control interface.
+
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Create a new graph page
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+To create a new graph page, select the Edit menu or right click on the editor to open a context menu.
+Choose the "Graph page options..." submenu and click on "Create a new graph page":
+
+.. image:: https://raw.githubusercontent.com/wiki/pothosware/pothos-gui/images/tutorial_pages_menu.png
+
+A dialog will appear asking the user to create a name for the new page.
+Enter a unique name for the new page:
+
+.. image:: https://raw.githubusercontent.com/wiki/pothosware/pothos-gui/images/tutorial_pages_dialog.png
+
+The new page will appear a new tab on the left side of the graph editor.
+Click on the tab to switch between graph editor pages:
+
+.. image:: https://raw.githubusercontent.com/wiki/pothosware/pothos-gui/images/tutorial_pages_crated.png
+
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Moving to another page
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Inserting graph breakers
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+----
 
 ===============================================
 Executing the design
 ===============================================
 
+----
+
 ===============================================
 The host explorer
 ===============================================
+
+----
 
 ===============================================
 Creating affinity zones
