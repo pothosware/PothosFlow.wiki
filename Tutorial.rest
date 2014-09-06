@@ -69,9 +69,9 @@ then click on an input streaming port.
 The clicks must occur in that order.
 A connection will be created from the output port to the input port.
 
-.. image:: https://raw.githubusercontent.com/wiki/pothosware/pothos-gui/images/tutorial_connection_stream_after.png
-
 .. image:: https://raw.githubusercontent.com/wiki/pothosware/pothos-gui/images/tutorial_connection_stream_before.png
+
+.. image:: https://raw.githubusercontent.com/wiki/pothosware/pothos-gui/images/tutorial_connection_stream_after.png
 
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 Connecting signals and slots
@@ -83,11 +83,25 @@ then click on the main body of block.
 The clicks must occur in that order.
 A connection will be created from the signal to the slot.
 
+.. image:: https://raw.githubusercontent.com/wiki/pothosware/pothos-gui/images/tutorial_connection_sigslots_before.png
+
+.. image:: https://raw.githubusercontent.com/wiki/pothosware/pothos-gui/images/tutorial_connection_sigslots_after.png
+
 Next, the connection must be configured by selecting
 from a list of available signals and available slots.
 The new signals and slots connection will have the text "Empty" on it.
 Double click on the connection to open a configuration panel for the connection.
 
+.. image:: https://raw.githubusercontent.com/wiki/pothosware/pothos-gui/images/tutorial_connection_sigslots_edit.png
+
+Click on an available slot, and click on an available signal.
+A new connection between that signal and slot will appear in the list.
+
+.. image:: https://raw.githubusercontent.com/wiki/pothosware/pothos-gui/images/tutorial_connection_sigslots_edit_connect.png
+
+Click the "Commit" button to apply the changes.
+
+.. image:: https://raw.githubusercontent.com/wiki/pothosware/pothos-gui/images/tutorial_connection_sigslots_edit_commit.png
 
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 Deleting a connection
