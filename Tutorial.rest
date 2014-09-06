@@ -1,3 +1,5 @@
+.. contents:: Pothos GUI tutorial table of contents
+
 ===============================================
 Launching the GUI
 ===============================================
@@ -16,11 +18,37 @@ Inserting a block
 
 The block tree is a dockable widget that allows the user to browse through the available processing blocks, read documentation, and to add blocks to the topology editor.
 
+.. image:: https://raw.githubusercontent.com/wiki/pothosware/pothos-gui/images/tutorial_block_tree_anatomy.png
+
 * The block tree is a dock widget, and can be moved and re-positioned within the main window.
 * If the block tree widget is not visible, make sure that "Block Tree" is checked under the view menu.
-* Block can be added via drag-and-drop, double clicking on a block, or clicking the block tree's "Add" button.
-* To search the block tree for a given block, enter keywords into the search bar at the top of the block tree.
-* Hit the Ctrl+F key sequence at any time to make the block tree visible, and give focus to the search bar.
+
+^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Searching for a block
+^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+To search the block tree for a given block, enter keywords into the search bar at the top of the block tree.
+In addition, hit the Ctrl+F key sequence at any time to make the block tree visible, and give focus to the search bar.
+
+.. image:: https://raw.githubusercontent.com/wiki/pothosware/pothos-gui/images/tutorial_block_tree_search.png
+
+^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Viewing documentation
+^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Mouse-over a block to view its associated documentation.
+
+.. image:: https://raw.githubusercontent.com/wiki/pothosware/pothos-gui/images/tutorial_block_tree_documentation.png
+
+^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Drag and drop blocks
+^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Use the mouse to drag and drop blocks from the block tree into the graph editor.
+In addition, a block can be added to the editor by double clicking the selection
+or by clicking the "Add" button.
+
+.. image:: https://raw.githubusercontent.com/wiki/pothosware/pothos-gui/images/tutorial_block_tree_dnd.png
 
 ===============================================
 Creating connections
