@@ -5,6 +5,15 @@ The Pothos graphical designer tool
 .. image:: http://www.joshknows.com/images/cache/a88960627c977ee93b544b8e8f24c438.png
 
 ================================================
+`Video demonstration`_
+================================================
+
+See the `introduction screencast`_ for a brief video tutorial on youtube.
+
+.. _`introduction screencast`: http://youtu.be/t1EXEBi9uuQ
+.. _`Video demonstration`: http://youtu.be/t1EXEBi9uuQ
+
+================================================
 `Documentation`_
 ================================================
 
@@ -12,15 +21,3 @@ See the `tutorial page`_ for a step-by-step guide with helpful screencaps.
 
 .. _`tutorial page`: https://github.com/pothosware/pothos-gui/wiki/Tutorial
 .. _`Documentation`: https://github.com/pothosware/pothos-gui/wiki/Tutorial
-
-================================================
-Screencaps
-================================================
-
-.. image:: https://github.com/pothosware/pothos-gui/wiki/images/properties_dialog_screencap.png
-
-.. image:: https://github.com/pothosware/pothos-gui/wiki/images/affinity_zones_screencap.png
-
-.. image:: https://github.com/pothosware/pothos-gui/wiki/images/signal_slots_screencap.png
-
-.. image:: https://github.com/pothosware/pothos-gui/wiki/images/zoom_demo.png
