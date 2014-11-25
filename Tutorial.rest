@@ -255,6 +255,10 @@ The host explorer panel is a dock widget, and can be moved and re-positioned wit
 If the host explorer panel is not visible, make sure that "Host Explorer" is checked under the view menu.
 By default, an entry for "localhost" will always be available.
 
+**Attention:** Learn more about remote hosts and the Pothos proxy server on the `Remote control guide`_.
+
+.. _`Remote control guide`: https://github.com/pothosware/pothos-library/wiki/RemoteControlGuide
+
 .. image:: https://raw.githubusercontent.com/wiki/pothosware/pothos-gui/images/tutorial_host_explorer.png
 
 ----
