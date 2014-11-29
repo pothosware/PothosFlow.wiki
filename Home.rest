@@ -5,13 +5,13 @@ The Pothos graphical designer tool
 .. image:: http://www.joshknows.com/images/cache/a88960627c977ee93b544b8e8f24c438.png
 
 ================================================
-`Video demonstration`_
+`Youtube Channel`_
 ================================================
 
 See the `introduction screencast`_ for a brief video tutorial on youtube.
 
-.. _`introduction screencast`: http://www.joshknows.com/download/pothos_intro_screencap.mp4
-.. _`Video demonstration`: http://www.joshknows.com/download/pothos_intro_screencap.mp4
+.. _`introduction screencast`: https://www.youtube.com/watch?v=1YatviflPLU
+.. _`Youtube Channel`: https://www.youtube.com/channel/UCmI5j5Y2i1aK4jvlIwzOu8g
 
 ================================================
 `Documentation`_
