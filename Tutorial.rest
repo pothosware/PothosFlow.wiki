@@ -58,12 +58,25 @@ Modify parameters
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 To modify the parameters of a block, double click on the block
-or select the block and choose Edit -> Properties from the menu.
+or select the block and choose Edit -> Object Properties from the menu.
 The properties panel dialog will appear.
 Use this panel to change various parameters,
 and click "Commit" button when done editing.
 
 .. image:: https://raw.githubusercontent.com/wiki/pothosware/pothos-gui/images/tutorial_block_props.png
+
+^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Global variables
+^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Create graph-wide global variables to reduce duplication of block parameters.
+To modify the global variables of a graph, double click the background
+or select the block and choose Edit -> Graph Properties from the menu.
+The properties panel dialog will appear.
+Use this panel to create and modify global variables,
+and click "Commit" button when done editing.
+
+.. image:: https://raw.githubusercontent.com/wiki/pothosware/pothos-gui/images/tutorial_global_variables.png
 
 ----
 
