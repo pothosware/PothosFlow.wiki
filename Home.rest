@@ -2,14 +2,14 @@
 The Pothos graphical designer tool
 ================================================
 
-.. image:: http://www.joshknows.com/images/cache/a88960627c977ee93b544b8e8f24c438.png
-
 The Pothos GUI is a component of the `Pothos data-flow framework`_.
 The GUI allows users to graphically design and test data-flow topologies.
 Blocks within these topologies can be interacted with graphically
 using control and plotting widgets.
 In addition, blocks can be distributed remotely using the graphical tool.
 Please see the tutorial below.
+
+.. image:: http://www.joshknows.com/images/cache/a88960627c977ee93b544b8e8f24c438.png
 
 .. _`Pothos data-flow framework`: https://github.com/pothosware/pothos/wiki
 
