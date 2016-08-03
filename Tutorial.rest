@@ -92,11 +92,12 @@ A block has two types of data consumers: input ports and a slot acceptor.
 Connecting streaming ports
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-To create a stream connection,
+To create a streaming connection,
 click on a output streaming port,
-then click on an input streaming port.
-The clicks must occur in that order.
-A connection will be created from the output port to the input port.
+and drag the mouse to an input streaming port.
+Acceptable connections points will highlight green.
+Release the mouse over the desired area and
+a connection will be created from the output port to the input port.
 
 .. image:: https://raw.githubusercontent.com/wiki/pothosware/pothos-gui/images/tutorial_connection_stream_before.png
 
@@ -108,9 +109,11 @@ Connecting signals and slots
 
 To create a signals and slots connection,
 click on a block's signal emitter,
-then click on the main body of block.
-The clicks must occur in that order.
-A connection will be created from the signal to the slot.
+and drag the mouse to the main body of the block.
+If the block has available slots,
+then the body of the block should highlight green.
+Release the mouse over the block and
+a connection will be created from the signal to the slot.
 
 .. image:: https://raw.githubusercontent.com/wiki/pothosware/pothos-gui/images/tutorial_connection_sigslots_before.png
 
