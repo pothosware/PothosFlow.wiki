@@ -6,11 +6,11 @@ Launching the GUI
 PothosGui should be in your executable search path.
 Open up a terminal and type PothosGui and hit enter:
 
-.. image:: https://raw.githubusercontent.com/wiki/pothosware/pothos-gui/images/tutorial_open_terminal.png
+.. image:: https://raw.githubusercontent.com/wiki/pothosware/PothosFlow/images/tutorial_open_terminal.png
 
 The following window should appear:
 
-.. image:: https://raw.githubusercontent.com/wiki/pothosware/pothos-gui/images/tutorial_opened_gui.png
+.. image:: https://raw.githubusercontent.com/wiki/pothosware/PothosFlow/images/tutorial_opened_gui.png
 
 ----
 
@@ -24,7 +24,7 @@ and choose to insert the selected block into the graph editor.
 The block tree panel is a dock widget, and can be moved and re-positioned within the main window.
 If the block tree panel is not visible, make sure that "Block Tree" is checked under the view menu.
 
-.. image:: https://raw.githubusercontent.com/wiki/pothosware/pothos-gui/images/tutorial_block_tree_anatomy.png
+.. image:: https://raw.githubusercontent.com/wiki/pothosware/PothosFlow/images/tutorial_block_tree_anatomy.png
 
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^
 Searching for a block
@@ -33,7 +33,7 @@ Searching for a block
 To search the block tree for a given block, enter keywords into the search bar at the top of the block tree.
 In addition, hit the Ctrl+F key sequence at any time to make the block tree visible, and give focus to the search bar.
 
-.. image:: https://raw.githubusercontent.com/wiki/pothosware/pothos-gui/images/tutorial_block_tree_search.png
+.. image:: https://raw.githubusercontent.com/wiki/pothosware/PothosFlow/images/tutorial_block_tree_search.png
 
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^
 Viewing documentation
@@ -41,7 +41,7 @@ Viewing documentation
 
 Mouse-over a block to view its associated documentation.
 
-.. image:: https://raw.githubusercontent.com/wiki/pothosware/pothos-gui/images/tutorial_block_tree_documentation.png
+.. image:: https://raw.githubusercontent.com/wiki/pothosware/PothosFlow/images/tutorial_block_tree_documentation.png
 
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^
 Drag and drop blocks
@@ -51,7 +51,7 @@ Use the mouse to drag and drop blocks from the block tree into the graph editor.
 In addition, a block can be added to the editor by double clicking the selection
 or by clicking the "Add Block" button.
 
-.. image:: https://raw.githubusercontent.com/wiki/pothosware/pothos-gui/images/tutorial_block_tree_dnd.png
+.. image:: https://raw.githubusercontent.com/wiki/pothosware/PothosFlow/images/tutorial_block_tree_dnd.png
 
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^
 Modify parameters
@@ -63,7 +63,7 @@ The properties panel dialog will appear.
 Use this panel to change various parameters,
 and click "Commit" button when done editing.
 
-.. image:: https://raw.githubusercontent.com/wiki/pothosware/pothos-gui/images/tutorial_block_props.png
+.. image:: https://raw.githubusercontent.com/wiki/pothosware/PothosFlow/images/tutorial_block_props.png
 
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^
 Global variables
@@ -76,7 +76,7 @@ The properties panel dialog will appear.
 Use this panel to create and modify global variables,
 and click "Commit" button when done editing.
 
-.. image:: https://raw.githubusercontent.com/wiki/pothosware/pothos-gui/images/tutorial_global_variables.png
+.. image:: https://raw.githubusercontent.com/wiki/pothosware/PothosFlow/images/tutorial_global_variables.png
 
 ----
 
@@ -99,9 +99,9 @@ Acceptable connections points will highlight green.
 Release the mouse over the desired area and
 a connection will be created from the output port to the input port.
 
-.. image:: https://raw.githubusercontent.com/wiki/pothosware/pothos-gui/images/tutorial_connection_stream_before.png
+.. image:: https://raw.githubusercontent.com/wiki/pothosware/PothosFlow/images/tutorial_connection_stream_before.png
 
-.. image:: https://raw.githubusercontent.com/wiki/pothosware/pothos-gui/images/tutorial_connection_stream_after.png
+.. image:: https://raw.githubusercontent.com/wiki/pothosware/PothosFlow/images/tutorial_connection_stream_after.png
 
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 Connecting signals and slots
@@ -115,9 +115,9 @@ then the body of the block should highlight green.
 Release the mouse over the block and
 a connection will be created from the signal to the slot.
 
-.. image:: https://raw.githubusercontent.com/wiki/pothosware/pothos-gui/images/tutorial_connection_sigslots_before.png
+.. image:: https://raw.githubusercontent.com/wiki/pothosware/PothosFlow/images/tutorial_connection_sigslots_before.png
 
-.. image:: https://raw.githubusercontent.com/wiki/pothosware/pothos-gui/images/tutorial_connection_sigslots_after.png
+.. image:: https://raw.githubusercontent.com/wiki/pothosware/PothosFlow/images/tutorial_connection_sigslots_after.png
 
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 Configuring signals and slots
@@ -128,17 +128,17 @@ from a list of available signals and available slots.
 The new signals and slots connection will have the text "Empty" on it.
 Double click on the connection to open its configuration panel.
 
-.. image:: https://raw.githubusercontent.com/wiki/pothosware/pothos-gui/images/tutorial_connection_sigslots_edit.png
+.. image:: https://raw.githubusercontent.com/wiki/pothosware/PothosFlow/images/tutorial_connection_sigslots_edit.png
 
 The configuration panel allows users to connect individual signals and slots by name.
 Click on an available slot to select it, and then click on an available signal.
 A new connection between the selected signal and slot will appear in the list.
 
-.. image:: https://raw.githubusercontent.com/wiki/pothosware/pothos-gui/images/tutorial_connection_sigslots_edit_connect.png
+.. image:: https://raw.githubusercontent.com/wiki/pothosware/PothosFlow/images/tutorial_connection_sigslots_edit_connect.png
 
 Click the "Commit" button to apply the changes.
 
-.. image:: https://raw.githubusercontent.com/wiki/pothosware/pothos-gui/images/tutorial_connection_sigslots_edit_commit.png
+.. image:: https://raw.githubusercontent.com/wiki/pothosware/PothosFlow/images/tutorial_connection_sigslots_edit_commit.png
 
 ----
 
@@ -157,7 +157,7 @@ The menu will have submenu called "Insert graph widgets...".
 This submenu contains a list of available graphical widgets which can be inserted into the editor.
 Select one of the available widgets from the list, and a new widget will appear in the editor.
 
-.. image:: https://raw.githubusercontent.com/wiki/pothosware/pothos-gui/images/tutorial_widget_blocks_menu.png
+.. image:: https://raw.githubusercontent.com/wiki/pothosware/PothosFlow/images/tutorial_widget_blocks_menu.png
 
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 Configure graphical widget
@@ -167,7 +167,7 @@ Graphical widgets can be moved around the editor and resized.
 Simply mouse over the widget and a size-grip will appear.
 The size grip can be used to move and resize the widget.
 
-.. image:: https://raw.githubusercontent.com/wiki/pothosware/pothos-gui/images/tutorial_widget_blocks_move.png
+.. image:: https://raw.githubusercontent.com/wiki/pothosware/PothosFlow/images/tutorial_widget_blocks_move.png
 
 ----
 
@@ -187,17 +187,17 @@ Create a new graph page
 To create a new graph page, select the Edit menu or right click on the editor to open a context menu.
 Choose the "Graph page options..." submenu and click on "Create a new graph page":
 
-.. image:: https://raw.githubusercontent.com/wiki/pothosware/pothos-gui/images/tutorial_pages_menu.png
+.. image:: https://raw.githubusercontent.com/wiki/pothosware/PothosFlow/images/tutorial_pages_menu.png
 
 A dialog will appear asking the user to create a name for the new page.
 Enter a unique name for the new page:
 
-.. image:: https://raw.githubusercontent.com/wiki/pothosware/pothos-gui/images/tutorial_pages_dialog.png
+.. image:: https://raw.githubusercontent.com/wiki/pothosware/PothosFlow/images/tutorial_pages_dialog.png
 
 The new page will appear a new tab on the left side of the graph editor.
 Click on the tab to switch between graph editor pages:
 
-.. image:: https://raw.githubusercontent.com/wiki/pothosware/pothos-gui/images/tutorial_pages_created.png
+.. image:: https://raw.githubusercontent.com/wiki/pothosware/PothosFlow/images/tutorial_pages_created.png
 
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 Moving to another page
@@ -207,7 +207,7 @@ To move graph objects to another page, first select one or more graph objects.
 Then select the Edit menu or right click on the editor to open a context menu.
 Choose the "Move graph objects..." submenu and select one of the available pages:
 
-.. image:: https://raw.githubusercontent.com/wiki/pothosware/pothos-gui/images/tutorial_pages_move.png
+.. image:: https://raw.githubusercontent.com/wiki/pothosware/PothosFlow/images/tutorial_pages_move.png
 
 ----
 
@@ -228,11 +228,11 @@ Inserting a breaker
 To create a new breaker, select the Edit menu or right click on the editor to open a context menu.
 Choose the "Graph page options..." submenu and click on "Insert input/output breaker":
 
-.. image:: https://raw.githubusercontent.com/wiki/pothosware/pothos-gui/images/tutorial_breakers_menu.png
+.. image:: https://raw.githubusercontent.com/wiki/pothosware/PothosFlow/images/tutorial_breakers_menu.png
 
 A dialog will appear asking the user to create a node name for the new breaker:
 
-.. image:: https://raw.githubusercontent.com/wiki/pothosware/pothos-gui/images/tutorial_breakers_dialog.png
+.. image:: https://raw.githubusercontent.com/wiki/pothosware/PothosFlow/images/tutorial_breakers_dialog.png
 
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 Connecting to a breaker
@@ -242,9 +242,9 @@ Breakers follow the same basic rules for creating connections.
 Click on the data provider, then click on the data acceptor.
 A new connection will be created.
 
-.. image:: https://raw.githubusercontent.com/wiki/pothosware/pothos-gui/images/tutorial_breakers_connected.png
+.. image:: https://raw.githubusercontent.com/wiki/pothosware/PothosFlow/images/tutorial_breakers_connected.png
 
-.. image:: https://raw.githubusercontent.com/wiki/pothosware/pothos-gui/images/tutorial_breakers_connected_p2.png
+.. image:: https://raw.githubusercontent.com/wiki/pothosware/PothosFlow/images/tutorial_breakers_connected_p2.png
 
 ----
 
@@ -256,7 +256,7 @@ Click the activate button in the toolbar or choose "Activate topology" from the 
 The design will begin to run and flow data across the connections.
 To deactivate the topology, simply click the button again.
 
-.. image:: https://raw.githubusercontent.com/wiki/pothosware/pothos-gui/images/tutorial_activate.png
+.. image:: https://raw.githubusercontent.com/wiki/pothosware/PothosFlow/images/tutorial_activate.png
 
 ----
 
@@ -273,9 +273,9 @@ By default, an entry for "localhost" will always be available.
 
 **Attention:** Learn more about remote hosts and the Pothos proxy server on the `Remote control guide`_.
 
-.. _`Remote control guide`: https://github.com/pothosware/pothos/wiki/RemoteControlGuide
+.. _`Remote control guide`: https://github.com/pothosware/PothosCore/wiki/RemoteControlGuide
 
-.. image:: https://raw.githubusercontent.com/wiki/pothosware/pothos-gui/images/tutorial_host_explorer.png
+.. image:: https://raw.githubusercontent.com/wiki/pothosware/PothosFlow/images/tutorial_host_explorer.png
 
 ----
 
@@ -289,7 +289,7 @@ The affinity zones panel is a dock widget, and can be moved and re-positioned wi
 If the affinity zones panel is not visible, make sure that "Affinity Zones" is checked under the view menu.
 By default, an entry for a "default" zone will always be available.
 
-.. image:: https://raw.githubusercontent.com/wiki/pothosware/pothos-gui/images/tutorial_affinity_zones.png
+.. image:: https://raw.githubusercontent.com/wiki/pothosware/PothosFlow/images/tutorial_affinity_zones.png
 
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 Creating an affinity zone
@@ -298,13 +298,13 @@ Creating an affinity zone
 To create a new affinity zone, open the the affinity zones panel.
 At the bottom of the panel, enter a unique name into the text entry and click "Create Zone".
 
-.. image:: https://raw.githubusercontent.com/wiki/pothosware/pothos-gui/images/tutorial_affinity_zones_create.png
+.. image:: https://raw.githubusercontent.com/wiki/pothosware/PothosFlow/images/tutorial_affinity_zones_create.png
 
 A new tab will appear for the affinity zone that you just created.
 Modify the properties in the panel as desired.
 Affinity zone changes are host-wide and will be saved to a global configuration file.
 
-.. image:: https://raw.githubusercontent.com/wiki/pothosware/pothos-gui/images/tutorial_affinity_zones_edit.png
+.. image:: https://raw.githubusercontent.com/wiki/pothosware/PothosFlow/images/tutorial_affinity_zones_edit.png
 
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 Applying an affinity zone
@@ -314,11 +314,11 @@ To apply an affinity zone, first select one or more graph blocks.
 Then, select the Edit menu or right click on the editor to open a context menu.
 Choose the "Graph blocks affinity..." submenu and click on an available affinity zone:
 
-.. image:: https://raw.githubusercontent.com/wiki/pothosware/pothos-gui/images/tutorial_affinity_zones_menu.png
+.. image:: https://raw.githubusercontent.com/wiki/pothosware/PothosFlow/images/tutorial_affinity_zones_menu.png
 
 The modified blocks will take on the color chosen for the selected affinity zone:
 
-.. image:: https://raw.githubusercontent.com/wiki/pothosware/pothos-gui/images/tutorial_affinity_zones_applied.png
+.. image:: https://raw.githubusercontent.com/wiki/pothosware/PothosFlow/images/tutorial_affinity_zones_applied.png
 
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 Additional affinity notes
