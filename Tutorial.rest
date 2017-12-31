@@ -1,13 +1,11 @@
-.. contents:: Pothos GUI tutorial table of contents
+.. contents:: Pothos Flow tutorial table of contents
 
 ===============================================
 Launching the GUI
 ===============================================
 
-**Note:** Pardon our development dust! On the latest master branch, not yet released, this executable is now named **PothosFlow**. Substitute PothosFlow into the same commands below. The rest of the tutorial is the same.
-
-PothosGui should be in your executable search path.
-Open up a terminal and type PothosGui and hit enter:
+PothosFlow should be in your executable search path.
+Open up a terminal and type PothosFlow and hit enter:
 
 .. image:: https://raw.githubusercontent.com/wiki/pothosware/PothosFlow/images/tutorial_open_terminal.png
 
